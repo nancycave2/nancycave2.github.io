@@ -1,0 +1,1737 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>渐渐击破妈妈的防线_母子沟通成长剧_家庭关系视频</title>
+  <meta name="description" content="渐渐击破妈妈的防线是家庭关系视频品牌，提供母子沟通短剧、亲子对话纪录片、成长故事访谈、家庭规则解析与观众评论共11个板块，适合关注亲子关系的家长与年轻人观看。">
+  <meta name="keywords" content="母子沟通短剧,亲子对话纪录片,家庭规则解析,成长故事访谈,家庭关系视频">
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --surface-alt: #f3efe9;
+      --ink: #2d2a26;
+      --ink-soft: #5e574f;
+      --ink-mute: #8c8479;
+      --line: #e5dfd6;
+      --brand: #a84f3a;
+      --brand-soft: #f6e9e3;
+      --accent: #3f6b5e;
+      --accent-soft: #e6f0ec;
+      --gold: #b98a3c;
+      --radius: 14px;
+      --radius-sm: 8px;
+      --shadow: 0 2px 12px rgba(45, 42, 38, 0.06);
+      --font: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    ul, ol { list-style: none; }
+    button { font-family: inherit; cursor: pointer; }
+
+    /* ===== 吸顶公告条 ===== */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--ink);
+      color: #f0ece5;
+      font-size: 13.5px;
+      letter-spacing: 0.02em;
+    }
+    .topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 8px 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .topbar .dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: #e0a86b;
+      flex-shrink: 0;
+      animation: pulse 2.4s infinite;
+    }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.35} }
+    .topbar b { color: #f0c9a8; font-weight: 600; }
+    .topbar a { color: #f0c9a8; border-bottom: 1px dotted #f0c9a8; }
+
+    /* ===== 吸顶页头 ===== */
+    .header {
+      position: sticky;
+      top: 33px;
+      z-index: 90;
+      background: rgba(250, 248, 245, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 66px;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; flex-shrink: 0; }
+    .brand-mark {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: linear-gradient(145deg, var(--brand), #c9705a);
+      display: grid; place-items: center;
+      box-shadow: 0 3px 10px rgba(168, 79, 58, 0.3);
+    }
+    .brand-mark svg { width: 22px; height: 22px; }
+    .brand-text { font-size: 18px; font-weight: 700; letter-spacing: 0.01em; color: var(--ink); }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex: 1;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a {
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      transition: background .18s, color .18s;
+    }
+    .nav a:hover, .nav a:focus-visible {
+      background: var(--brand-soft);
+      color: var(--brand);
+      outline: none;
+    }
+    .nav a:focus-visible { box-shadow: 0 0 0 2px var(--brand); }
+    .header-cta {
+      flex-shrink: 0;
+      padding: 8px 18px;
+      border-radius: 9px;
+      background: var(--brand);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      transition: background .18s;
+    }
+    .header-cta:hover { background: #8f3f2c; }
+    .header-cta:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+    /* ===== 首屏 ===== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(185, 138, 60, 0.10), transparent 46%),
+        radial-gradient(circle at 12% 82%, rgba(63, 107, 94, 0.08), transparent 42%),
+        var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 58px 24px 64px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 13px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      letter-spacing: 0.04em;
+    }
+    .hero h1 {
+      font-size: clamp(30px, 4vw, 46px);
+      line-height: 1.24;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+    .hero h1 .hl {
+      color: var(--brand);
+      position: relative;
+      white-space: nowrap;
+    }
+    .hero-desc {
+      font-size: 16.5px;
+      color: var(--ink-soft);
+      max-width: 540px;
+      margin-bottom: 28px;
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 26px;
+      background: var(--brand);
+      color: #fff;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 15px;
+      border: none;
+      transition: background .18s, transform .18s;
+    }
+    .btn-primary:hover { background: #8f3f2c; transform: translateY(-1px); }
+    .btn-primary:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      border: 1.5px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-soft);
+      font-weight: 600;
+      font-size: 15px;
+      transition: border-color .18s, color .18s;
+    }
+    .btn-ghost:hover { border-color: var(--brand); color: var(--brand); }
+    .btn-ghost:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+    .hero-stats {
+      display: flex;
+      gap: 34px;
+      margin-top: 34px;
+      padding-top: 26px;
+      border-top: 1px solid var(--line);
+      flex-wrap: wrap;
+    }
+    .hero-stat .num { font-size: 24px; font-weight: 800; color: var(--brand); line-height: 1.2; }
+    .hero-stat .lbl { font-size: 13px; color: var(--ink-mute); }
+
+    /* 首屏视觉构图 */
+    .hero-visual {
+      position: relative;
+      aspect-ratio: 1 / 1.02;
+      max-width: 440px;
+      margin-left: auto;
+      width: 100%;
+    }
+    .hero-visual .frame {
+      position: absolute;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 14px 40px rgba(45, 42, 38, 0.16);
+      border: 5px solid #fff;
+    }
+    .hero-visual .frame img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-visual .f1 { width: 62%; height: 66%; top: 0; left: 0; z-index: 2; }
+    .hero-visual .f2 { width: 52%; height: 50%; bottom: 6%; right: 0; z-index: 3; }
+    .hero-visual .badge {
+      position: absolute;
+      z-index: 4;
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 10px 15px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--line);
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hero-visual .badge .bdot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .hero-visual .b1 { top: 8%; right: 2%; }
+    .hero-visual .b2 { bottom: 0; left: 4%; }
+    .hero-visual .ring {
+      position: absolute;
+      width: 220px; height: 220px;
+      border-radius: 50%;
+      border: 1.5px dashed var(--line);
+      top: 30%; left: 34%;
+      z-index: 0;
+    }
+
+    /* ===== 主布局：双栏标准 ===== */
+    .layout {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: 40px;
+      align-items: start;
+    }
+    .main-col { min-width: 0; }
+    .side-col { min-width: 0; }
+
+    /* 通用板块 */
+    .section { padding: 46px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 118px; }
+    .section:last-child { border-bottom: none; }
+    .sec-head { margin-bottom: 26px; }
+    .sec-eyebrow {
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--brand);
+      text-transform: uppercase;
+      margin-bottom: 7px;
+    }
+    .sec-title {
+      font-size: clamp(21px, 2.4vw, 27px);
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+    .sec-lead {
+      font-size: 15px;
+      color: var(--ink-soft);
+      margin-top: 9px;
+      max-width: 640px;
+    }
+
+    /* 概览段落 */
+    .overview-text p {
+      font-size: 15.5px;
+      color: var(--ink-soft);
+      margin-bottom: 14px;
+      text-align: justify;
+    }
+    .overview-text p strong { color: var(--ink); font-weight: 700; }
+    .overview-tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
+    .tag {
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 20px;
+      background: var(--surface-alt);
+      color: var(--ink-soft);
+      border: 1px solid var(--line);
+    }
+    .tag.accent { background: var(--brand-soft); color: var(--brand); border-color: transparent; }
+
+    /* 精选卡片网格 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: box-shadow .2s, transform .2s;
+    }
+    .card:hover { box-shadow: 0 8px 26px rgba(45, 42, 38, 0.1); transform: translateY(-2px); }
+    .card-thumb { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--surface-alt); }
+    .card-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+    .card:hover .card-thumb img { transform: scale(1.04); }
+    .card-type {
+      position: absolute;
+      top: 10px; left: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 6px;
+      background: rgba(45, 42, 38, 0.78);
+      color: #fff;
+      backdrop-filter: blur(4px);
+    }
+    .card-body { padding: 15px 16px 17px; display: flex; flex-direction: column; flex: 1; }
+    .card-title { font-size: 16px; font-weight: 700; line-height: 1.4; margin-bottom: 7px; color: var(--ink); }
+    .card-desc { font-size: 13.5px; color: var(--ink-soft); line-height: 1.65; flex: 1; margin-bottom: 12px; }
+    .card-meta { display: flex; align-items: center; gap: 12px; font-size: 12.5px; color: var(--ink-mute); flex-wrap: wrap; }
+    .card-meta .score { color: var(--gold); font-weight: 700; }
+    .card-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 11px; }
+    .card-tags span {
+      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 5px;
+      background: var(--surface-alt);
+      color: var(--ink-soft);
+    }
+
+    /* 最新更新列表 */
+    .update-list { display: flex; flex-direction: column; }
+    .update-item {
+      display: flex;
+      gap: 16px;
+      padding: 15px 0;
+      border-bottom: 1px dashed var(--line);
+      align-items: flex-start;
+    }
+    .update-item:last-child { border-bottom: none; }
+    .update-time {
+      flex-shrink: 0;
+      width: 72px;
+      font-size: 12.5px;
+      color: var(--ink-mute);
+      font-weight: 600;
+      padding-top: 2px;
+    }
+    .update-time.today { color: var(--brand); }
+    .update-content { flex: 1; min-width: 0; }
+    .update-name { font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 3px; }
+    .update-name .ep {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 1px 7px;
+      border-radius: 4px;
+      margin-left: 6px;
+      vertical-align: 1px;
+    }
+    .update-summary { font-size: 13.5px; color: var(--ink-soft); }
+
+    /* 分类入口 */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .cat-item {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 16px 15px;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      transition: border-color .18s, background .18s;
+    }
+    .cat-item:hover, .cat-item:focus-visible {
+      border-color: var(--brand);
+      background: var(--brand-soft);
+      outline: none;
+    }
+    .cat-item:focus-visible { box-shadow: 0 0 0 2px var(--brand); }
+    .cat-name { font-size: 15px; font-weight: 700; color: var(--ink); }
+    .cat-count { font-size: 12px; color: var(--ink-mute); }
+
+    /* 深度解析正文 */
+    .deep-article h3 {
+      font-size: 18.5px;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 26px 0 11px;
+      padding-left: 12px;
+      border-left: 4px solid var(--brand);
+      line-height: 1.4;
+    }
+    .deep-article h3:first-child { margin-top: 0; }
+    .deep-article p { font-size: 15.5px; color: var(--ink-soft); margin-bottom: 13px; text-align: justify; }
+    .deep-article ul { margin: 0 0 15px; padding-left: 4px; }
+    .deep-article ul li {
+      position: relative;
+      padding-left: 20px;
+      font-size: 15px;
+      color: var(--ink-soft);
+      margin-bottom: 8px;
+    }
+    .deep-article ul li::before {
+      content: "";
+      position: absolute;
+      left: 2px; top: 10px;
+      width: 7px; height: 7px;
+      border-radius: 2px;
+      background: var(--brand);
+      opacity: .7;
+    }
+    .deep-article strong { color: var(--ink); font-weight: 700; }
+
+    /* 体验指南步骤 */
+    .guide-steps { display: flex; flex-direction: column; gap: 16px; counter-reset: step; }
+    .guide-step {
+      display: flex;
+      gap: 16px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 17px 18px;
+    }
+    .guide-step .num {
+      flex-shrink: 0;
+      width: 32px; height: 32px;
+      border-radius: 9px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-weight: 800;
+      font-size: 15px;
+      display: grid; place-items: center;
+    }
+    .guide-step h4 { font-size: 15.5px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+    .guide-step p { font-size: 13.8px; color: var(--ink-soft); }
+
+    /* FAQ */
+    .faq-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 15px 18px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      transition: background .18s;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary:hover { background: var(--surface-alt); }
+    .faq-item summary:focus-visible { outline: 2px solid var(--brand); outline-offset: -2px; }
+    .faq-item summary .chev {
+      width: 18px; height: 18px;
+      flex-shrink: 0;
+      border-right: 2px solid var(--ink-mute);
+      border-bottom: 2px solid var(--ink-mute);
+      transform: rotate(45deg);
+      transition: transform .22s;
+      margin-top: -3px;
+    }
+    .faq-item[open] summary .chev { transform: rotate(-135deg); margin-top: 3px; }
+    .faq-item[open] summary { background: var(--surface-alt); }
+    .faq-body { padding: 4px 18px 17px; font-size: 14.5px; color: var(--ink-soft); line-height: 1.75; }
+
+    /* 用户评论 */
+    .comment-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .comment-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .comment-head { display: flex; align-items: center; gap: 9px; }
+    .avatar {
+      width: 30px; height: 30px;
+      border-radius: 50%;
+      display: grid; place-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .comment-name { font-size: 13.5px; font-weight: 700; color: var(--ink); }
+    .comment-stars { margin-left: auto; font-size: 11px; color: var(--gold); letter-spacing: 1px; }
+    .comment-text { font-size: 13.5px; color: var(--ink-soft); line-height: 1.68; }
+    .comment-ref { font-size: 12px; color: var(--brand); }
+
+    /* 相关资讯 */
+    .news-list { display: flex; flex-direction: column; gap: 18px; }
+    .news-item {
+      display: flex;
+      gap: 16px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      transition: box-shadow .2s;
+    }
+    .news-item:hover { box-shadow: var(--shadow); }
+    .news-thumb { flex-shrink: 0; width: 132px; aspect-ratio: 3 / 2; overflow: hidden; background: var(--surface-alt); }
+    .news-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .news-body { padding: 13px 16px 14px 0; flex: 1; min-width: 0; }
+    .news-date { font-size: 12px; color: var(--ink-mute); font-weight: 600; margin-bottom: 4px; }
+    .news-title { font-size: 15.5px; font-weight: 700; color: var(--ink); margin-bottom: 5px; line-height: 1.4; }
+    .news-summary { font-size: 13.5px; color: var(--ink-soft); }
+
+    /* 相关推荐标签索引 */
+    .rec-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .rec-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      transition: border-color .18s, color .18s, background .18s;
+    }
+    .rec-tag:hover, .rec-tag:focus-visible {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+      outline: none;
+    }
+    .rec-tag:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
+    .rec-tag .rt-count { font-size: 12px; color: var(--ink-mute); font-weight: 500; }
+
+    /* 排行榜 */
+    .rank-list { display: flex; flex-direction: column; gap: 2px; }
+    .rank-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      transition: border-color .18s;
+    }
+    .rank-item:hover { border-color: var(--gold); }
+    .rank-no {
+      flex-shrink: 0;
+      width: 26px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink-mute);
+      text-align: center;
+    }
+    .rank-item:nth-child(1) .rank-no { color: var(--brand); }
+    .rank-item:nth-child(2) .rank-no { color: var(--gold); }
+    .rank-item:nth-child(3) .rank-no { color: var(--accent); }
+    .rank-main { flex: 1; min-width: 0; }
+    .rank-name { font-size: 14.5px; font-weight: 700; color: var(--ink); margin-bottom: 2px; }
+    .rank-sub { font-size: 12.5px; color: var(--ink-mute); }
+    .rank-score { font-size: 13px; font-weight: 700; color: var(--gold); flex-shrink: 0; }
+
+    /* ===== 侧栏 ===== */
+    .side-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 18px 20px;
+      margin-bottom: 22px;
+    }
+    .side-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .side-title::before {
+      content: "";
+      width: 4px; height: 15px;
+      border-radius: 2px;
+      background: var(--brand);
+    }
+    .side-links { display: flex; flex-direction: column; gap: 3px; }
+    .side-links a {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      border-radius: 7px;
+      font-size: 14px;
+      color: var(--ink-soft);
+      transition: background .16s, color .16s;
+    }
+    .side-links a:hover, .side-links a:focus-visible {
+      background: var(--brand-soft);
+      color: var(--brand);
+      outline: none;
+    }
+    .side-links a:focus-visible { box-shadow: 0 0 0 2px var(--brand); }
+    .side-links a .sl-count { font-size: 12px; color: var(--ink-mute); }
+    .side-hot { display: flex; flex-direction: column; gap: 12px; }
+    .side-hot-item { display: flex; gap: 11px; align-items: flex-start; }
+    .side-hot-no {
+      flex-shrink: 0;
+      width: 20px; height: 20px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      color: var(--ink-mute);
+      font-size: 12px;
+      font-weight: 800;
+      display: grid; place-items: center;
+      margin-top: 2px;
+    }
+    .side-hot-item:nth-child(1) .side-hot-no { background: var(--brand); color: #fff; }
+    .side-hot-item:nth-child(2) .side-hot-no { background: var(--gold); color: #fff; }
+    .side-hot-item:nth-child(3) .side-hot-no { background: var(--accent); color: #fff; }
+    .side-hot-name { font-size: 13.5px; font-weight: 600; color: var(--ink); line-height: 1.45; }
+    .side-hot-meta { font-size: 12px; color: var(--ink-mute); }
+    .side-note {
+      font-size: 13px;
+      color: var(--ink-soft);
+      background: var(--surface-alt);
+      border-radius: var(--radius-sm);
+      padding: 13px 14px;
+      line-height: 1.7;
+    }
+    .side-note b { color: var(--ink); }
+
+    /* ===== 页尾 ===== */
+    .footer {
+      background: var(--ink);
+      color: #cfc8bf;
+      margin-top: 20px;
+    }
+    .footer-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 46px 24px 26px;
+    }
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 34px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .footer-brand { display: flex; align-items: center; gap: 11px; margin-bottom: 13px; }
+    .footer-brand .brand-text { color: #f2ede6; }
+    .footer-brand .brand-mark { box-shadow: none; }
+    .footer-desc { font-size: 13.5px; color: #a49c92; line-height: 1.75; max-width: 300px; }
+    .footer-col h5 { font-size: 13.5px; color: #f2ede6; font-weight: 700; margin-bottom: 13px; letter-spacing: 0.03em; }
+    .footer-col a { display: block; font-size: 13.5px; color: #a49c92; padding: 4px 0; transition: color .16s; }
+    .footer-col a:hover, .footer-col a:focus-visible { color: #f0c9a8; outline: none; }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      padding-top: 22px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: #8a8178;
+    }
+    .footer-bottom .fb-note { max-width: 620px; line-height: 1.7; }
+    .footer-bottom a { color: #a49c92; }
+    .footer-bottom a:hover { color: #f0c9a8; }
+
+    /* 回到顶部 */
+    .to-top {
+      position: fixed;
+      right: 20px; bottom: 24px;
+      width: 42px; height: 42px;
+      border-radius: 12px;
+      background: var(--brand);
+      color: #fff;
+      border: none;
+      display: grid; place-items: center;
+      box-shadow: 0 6px 18px rgba(168, 79, 58, 0.35);
+      z-index: 80;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .25s, visibility .25s, background .18s;
+    }
+    .to-top.show { opacity: 1; visibility: visible; }
+    .to-top:hover { background: #8f3f2c; }
+    .to-top:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+    .to-top svg { width: 18px; height: 18px; }
+
+    /* ===== 响应式 ===== */
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+      .side-col {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 22px;
+        padding-bottom: 30px;
+      }
+      .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+      .hero-visual { max-width: 380px; margin: 0 auto; }
+      .footer-top { grid-template-columns: 1.4fr 1fr 1fr; }
+      .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    @media (max-width: 740px) {
+      .header-inner { height: 58px; gap: 14px; padding: 0 16px; }
+      .brand-text { font-size: 16px; }
+      .brand-mark { width: 33px; height: 33px; border-radius: 9px; }
+      .header-cta { padding: 7px 13px; font-size: 13px; }
+      .nav a { padding: 6px 10px; font-size: 13.5px; }
+      .topbar-inner { padding: 7px 16px; font-size: 12.5px; }
+      .hero-inner { padding: 40px 16px 46px; }
+      .layout { padding: 0 16px; }
+      .card-grid { grid-template-columns: 1fr; }
+      .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .comment-grid { grid-template-columns: 1fr; }
+      .side-col { grid-template-columns: 1fr; }
+      .news-thumb { width: 100px; }
+      .news-body { padding-right: 12px; }
+      .section { padding: 36px 0; scroll-margin-top: 106px; }
+      .hero-stats { gap: 22px; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 26px; }
+      .footer-desc { max-width: none; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+      .hero-visual { max-width: 320px; }
+      .update-time { width: 62px; font-size: 12px; }
+    }
+    @media (max-width: 380px) {
+      .cat-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- ===== 吸顶公告条 ===== -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span class="dot" aria-hidden="true"></span>
+      <span><b>11 月 25 日更新</b>：《晚餐桌上的沉默》第 8 集上线，新增「边界谈判」规则解析档案 3 份。</span>
+      <a href="/#latest">查看更新 &rarr;</a>
+    </div>
+  </div>
+
+  <!-- ===== 吸顶页头 ===== -->
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="渐渐击破妈妈的防线 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3C8 3 5 6.2 5 10.2c0 2.6 1.4 4.9 3.6 6.2L8 21h8l-.6-4.6c2.2-1.3 3.6-3.6 3.6-6.2C19 6.2 16 3 12 3Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9.5 9.5c0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">渐渐击破妈妈的防线</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="/#overview">领域概览</a>
+        <a href="/#featured">精选推荐</a>
+        <a href="/#latest">最新更新</a>
+        <a href="/#categories">分类频道</a>
+        <a href="/#deepdive">深度解析</a>
+        <a href="/#guide">体验指南</a>
+        <a href="/#comments">观众评论</a>
+        <a href="/#rank">热门榜单</a>
+      </nav>
+      <button class="header-cta" type="button" onclick="document.getElementById('featured').scrollIntoView({behavior:'smooth'})">开始观看</button>
+    </div>
+  </header>
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="hero-eyebrow">家庭关系 · 沟通成长 · 每周三更新</span>
+        <h1>渐渐击破妈妈的防线</h1>
+        <p class="hero-desc">
+          一部记录母子对话如何从僵持走向理解的视频品牌。这里有餐桌上的沉默与破冰、规则谈判的现场记录、两代人对同一件事的不同讲法，以及观众自己写下的家庭沟通笔记。
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="/#featured">
+            看精选短剧
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn-ghost" href="/#guide">阅读观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="num">128</div><div class="lbl">集对话实录</div></div>
+          <div class="hero-stat"><div class="num">36</div><div class="lbl">份规则档案</div></div>
+          <div class="hero-stat"><div class="num">9.2</div><div class="lbl">观众综合评分</div></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <span class="ring"></span>
+        <div class="frame f1">
+          <img src="https://picsum.photos/seed/mama-dinner18/400/420" alt="晚餐桌上的母子对话场景封面" width="400" height="420" loading="lazy">
+        </div>
+        <div class="frame f2">
+          <img src="https://picsum.photos/seed/mama-rule07/400/380" alt="家庭规则档案与手写笔记封面" width="400" height="380" loading="lazy">
+        </div>
+        <div class="badge b1"><span class="bdot"></span>今晚 20:00 直播</div>
+        <div class="badge b2">新档案 · 边界谈判 3 则</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 主布局 ===== -->
+  <div class="layout">
+
+    <!-- 主内容列 -->
+    <main class="main-col">
+
+      <!-- 1. 领域概览 -->
+      <section class="section" id="overview">
+        <div class="sec-head">
+          <div class="sec-eyebrow">主题领域概览</div>
+          <h2 class="sec-title">从餐桌到规则书：这个领域在讲什么</h2>
+        </div>
+        <div class="overview-text">
+          <p>
+            「渐渐击破妈妈的防线」关注的不是对抗，而是一个家庭内部<strong>沟通方式的变化过程</strong>。它把镜头对准那些最容易卡住的场景——晚饭时谁先开口、周末安排由谁定、手机使用怎么谈、旧账要不要翻。这些片段被整理成短剧、对话实录和规则档案三种形态，分别对应「看别人的故事」「听真实的对话」「找可参考的方法」。
+          </p>
+          <p>
+            目前内容涵盖六个方向：<strong>餐桌对话</strong>记录一日三餐里自然发生的交锋与和解；<strong>边界谈判</strong>拆解作息、社交、消费上的分歧如何落到具体约定；<strong>旧事重提</strong>讨论翻旧账的时机与代价；<strong>沉默观察</strong>用长镜头记录没被说出口的部分；<strong>第三方视角</strong>请父亲、手足或朋友谈他们看到的母子关系；<strong>规则迭代</strong>追踪一个家庭约定从草稿到修订的全过程。
+          </p>
+          <p>
+            值得优先看的是《晚餐桌上的沉默》系列——它用连续八集讲同一顿饭，每一集只推进一个小让步，把「防线」被一点点放下的过程拍得具体可感。如果更关心方法，可以跳到《边界谈判档案》，里面有 36 份真实家庭写下的约定文本与后续反馈。
+          </p>
+          <div class="overview-tags">
+            <span class="tag accent">家庭沟通</span>
+            <span class="tag">母子关系</span>
+            <span class="tag">规则协商</span>
+            <span class="tag">对话纪录片</span>
+            <span class="tag">成长故事</span>
+            <span class="tag">沉默观察</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 精选推荐 -->
+      <section class="section" id="featured">
+        <div class="sec-head">
+          <div class="sec-eyebrow">精选内容推荐</div>
+          <h2 class="sec-title">这 8 部值得先看的短剧与实录</h2>
+          <p class="sec-lead">每一部对应一种具体的沟通情境，附带类型标签与看点，方便按自己的处境选择。</p>
+        </div>
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/mama-dinner01/400/300" alt="《晚餐桌上的沉默》第一集封面" width="400" height="300" loading="lazy">
+              <span class="card-type">对话短剧</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">晚餐桌上的沉默</h3>
+              <div class="card-tags"><span>餐桌对话</span><span>冷场破冰</span><span>连续剧</span></div>
+              <p class="card-desc">八集只拍一顿饭，从各自刷手机到有人先开口。看点在于每一集只让一个人退半步，把关系的松动拍成可数的动作。更新至第 8 集。</p>
+              <div class="card-meta"><span class="score">9.4</span><span>12.8 万次观看</span><span>今天更新</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/mama-rule02/400/300" alt="《边界谈判档案》规则文本封面" width="400" height="300" loading="lazy">
+              <span class="card-type">规则档案</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">边界谈判档案</h3>
+              <div class="card-tags"><span>规则协商</span><span>作息约定</span><span>文本实录</span></div>
+              <p class="card-desc">收录 36 份真实家庭写下的约定文本，涵盖手机使用、晚归时间、零花钱额度。每份附后续三个月的执行反馈，能看出哪类条款真正落地。</p>
+              <div class="card-meta"><span class="score">9.1</span><span>8.6 万次查阅</span><span>11 月 24 日更新</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/mama-silence03/400/300" alt="《沉默观察》长镜头记录封面" width="400" height="300" loading="lazy">
+              <span class="card-type">观察纪录片</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">沉默观察：没说出口的十五分钟</h3>
+              <div class="card-tags"><span>沉默观察</span><span>长镜头</span><span>非语言</span></div>
+              <p class="card-desc">固定机位记录一顿饭后各自沉默的十五分钟，不加旁白。看点在于表情、收拾碗筷的节奏和谁先起身，这些细节比台词更能说明关系温度。</p>
+              <div class="card-meta"><span class="score">8.9</span><span>5.2 万次观看</span><span>11 月 21 日上线</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/mama-father04/400/300" alt="《第三方视角：父亲怎么说》访谈封面" width="400" height="300" loading="lazy">
+              <span class="card-type">访谈</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">第三方视角：父亲怎么说</h3>
+              <div class="card-tags"><span>第三方视角</span><span>访谈</span><span>家庭系统</span></div>
+              <p class="card-desc">请六位父亲谈他们眼中妻子与孩子的拉锯。有人承认自己长期缺席，有人第一次说出「其实我怕站错队」。适合想理解家庭三角关系的人。</p>
+              <div class="card-meta"><span class="score">9.0</span><span>6.7 万次观看</span><span>11 月 19 日上线</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/mama-oldstory05/400/300" alt="《旧事重提的分寸》剧照封面" width="400" height="300" loading="lazy">
+              <span class="card-type">对话短剧</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">旧事重提的分寸</h3>
+              <div class="card-tags"><span>旧事重提</span><span>翻旧账</span><span>时机判断</span></div>
+              <p class="card-desc">三集分别演示在饭前、饭中、饭后提同一件旧事的不同结果。看点在于它不评判对错，而是把「什么时候说」拆成可以观察的变量。</p>
+              <div class="card-meta"><span class="score">8.7</span><span>4.9 万次观看</span><span>11 月 16 日上线</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/mama-iterate06/400/300" alt="《规则迭代：一份家规的七次修订》封面" width="400" height="300" loading="lazy">
+              <span class="card-type">规则档案</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">规则迭代：一份家规的七次修订</h3>
+              <div class="card-tags"><span>规则迭代</span><span>家规修订</span><span>过程记录</span></div>
+              <p class="card-desc">完整呈现一个三口之家从手写草稿到第七版约定书的修改痕迹。每一处删改旁边都有当时的争执记录，能看清妥协是怎么一点点发生的。</p>
+              <div class="card-meta"><span class="score">9.2</span><span>7.4 万次查阅</span><span>11 月 23 日更新</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/mama-sibling07/400/300" alt="《手足眼中的那场拉锯》访谈封面" width="400" height="300" loading="lazy">
+              <span class="card-type">访谈</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">手足眼中的那场拉锯</h3>
+              <div class="card-tags"><span>第三方视角</span><span>手足访谈</span><span>旁观者</span></div>
+              <p class="card-desc">请弟弟妹妹们描述他们看到的母子交锋。有人说自己学会了两头传话，有人说一直羡慕能被管。旁观的视角往往比当事人更能说清模式。</p>
+              <div class="card-meta"><span class="score">8.8</span><span>3.8 万次观看</span><span>11 月 14 日上线</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/mama-weekend08/400/300" alt="《周末安排谁说了算》剧照封面" width="400" height="300" loading="lazy">
+              <span class="card-type">对话短剧</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">周末安排谁说了算</h3>
+              <div class="card-tags"><span>边界谈判</span><span>时间分配</span><span>协商</span></div>
+              <p class="card-desc">两集讲同一场周末计划冲突：一集由母亲定，一集由孩子提方案。对比着看能发现，争的往往不是去哪，而是「谁有提议权」。</p>
+              <div class="card-meta"><span class="score">8.6</span><span>5.5 万次观看</span><span>11 月 11 日上线</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="section" id="latest">
+        <div class="sec-head">
+          <div class="sec-eyebrow">最新更新 / 动态</div>
+          <h2 class="sec-title">11 月 25 日前后上线与解封的内容</h2>
+        </div>
+        <div class="update-list">
+          <div class="update-item">
+            <div class="update-time today">今天 09:30</div>
+            <div class="update-content">
+              <div class="update-name">晚餐桌上的沉默<span class="ep">第 8 集</span></div>
+              <div class="update-summary">母亲第一次没有追问成绩，转而问「今天有什么想说的」，全季转折点。</div>
+            </div>
+          </div>
+          <div class="update-item">
+            <div class="update-time today">今天 08:10</div>
+            <div class="update-content">
+              <div class="update-name">边界谈判档案<span class="ep">新增 3 份</span></div>
+              <div class="update-summary">「晚归时间」「手机睡前存放」「周末零花钱」三份约定文本及三个月反馈解封。</div>
+            </div>
+          </div>
+          <div class="update-item">
+            <div class="update-time">昨天 21:10</div>
+            <div class="update-content">
+              <div class="update-name">规则迭代：一份家规的七次修订<span class="ep">第七版</span></div>
+              <div class="update-summary">最终版约定书上线，删去两条从未执行的条款，新增一条双方都能接受的退出机制。</div>
+            </div>
+          </div>
+          <div class="update-item">
+            <div class="update-time">昨天 18:40</div>
+            <div class="update-content">
+              <div class="update-name">今晚直播：怎么和妈妈谈一次手机使用</div>
+              <div class="update-summary">11 月 25 日 20:00 开播，主持人与两位家庭沟通顾问现场拆解真实提问。</div>
+            </div>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 23 日</div>
+            <div class="update-content">
+              <div class="update-name">沉默观察：没说出口的十五分钟<span class="ep">加更</span></div>
+              <div class="update-summary">新增厨房机位版本，同一时段换一个视角，观众可对照两版看谁先移开视线。</div>
+            </div>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 22 日</div>
+            <div class="update-content">
+              <div class="update-name">第三方视角：父亲怎么说<span class="ep">第 6 位</span></div>
+              <div class="update-summary">最末一位受访父亲谈「怕站错队」，访谈上线后评论区出现大量相似经历。</div>
+            </div>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 20 日</div>
+            <div class="update-content">
+              <div class="update-name">旧事重提的分寸<span class="ep">第 3 集</span></div>
+              <div class="update-summary">饭后场景上线，这一集里同一句开场白被换了三种语气，结果不同。</div>
+            </div>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 18 日</div>
+            <div class="update-content">
+              <div class="update-name">规则迭代：一份家规的七次修订<span class="ep">第六版</span></div>
+              <div class="update-summary">新增「冷静期」条款：任何一方可以要求暂停讨论 24 小时，不必当场给结论。</div>
+            </div>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 15 日</div>
+            <div class="update-content">
+              <div class="update-name">手足眼中的那场拉锯<span class="ep">第 4 位</span></div>
+              <div class="update-summary">一位妹妹讲述自己如何成为母子之间的传话筒，以及后来为什么拒绝再传。</div>
+            </div>
+          </div>
+          <div class="update-item">
+            <div class="update-time">11 月 12 日</div>
+            <div class="update-content">
+              <div class="update-name">周末安排谁说了算<span class="ep">第 2 集</span></div>
+              <div class="update-summary">由孩子提方案的那一集上线，母亲全程只问三个问题，结果出人意料。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 分类入口 -->
+      <section class="section" id="categories">
+        <div class="sec-head">
+          <div class="sec-eyebrow">分类频道</div>
+          <h2 class="sec-title">按沟通情境找内容</h2>
+          <p class="sec-lead">八个频道对应八类最常见的家庭沟通场景，点进去看全部相关短剧、实录与档案。</p>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="/#featured">
+            <span class="cat-name">餐桌对话</span>
+            <span class="cat-count">32 部 · 最常更新</span>
+          </a>
+          <a class="cat-item" href="/#featured">
+            <span class="cat-name">边界谈判</span>
+            <span class="cat-count">24 部 · 含 36 份档案</span>
+          </a>
+          <a class="cat-item" href="/#featured">
+            <span class="cat-name">旧事重提</span>
+            <span class="cat-count">11 部 · 时机判断</span>
+          </a>
+          <a class="cat-item" href="/#featured">
+            <span class="cat-name">沉默观察</span>
+            <span class="cat-count">9 部 · 长镜头</span>
+          </a>
+          <a class="cat-item" href="/#featured">
+            <span class="cat-name">第三方视角</span>
+            <span class="cat-count">16 部 · 访谈为主</span>
+          </a>
+          <a class="cat-item" href="/#featured">
+            <span class="cat-name">规则迭代</span>
+            <span class="cat-count">18 部 · 过程记录</span>
+          </a>
+          <a class="cat-item" href="/#featured">
+            <span class="cat-name">手足旁听</span>
+            <span class="cat-count">7 部 · 旁观者说</span>
+          </a>
+          <a class="cat-item" href="/#featured">
+            <span class="cat-name">观众投稿</span>
+            <span class="cat-count">41 则 · 持续收录</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. 深度解析正文 -->
+      <section class="section" id="deepdive">
+        <div class="sec-head">
+          <div class="sec-eyebrow">深度解析</div>
+          <h2 class="sec-title">「防线」是怎么被一点点放下的：三种内容形态的差异</h2>
+        </div>
+        <div class="deep-article">
+          <p>
+            在「渐渐击破妈妈的防线」这个主题下，内容并不是简单记录争吵，而是把关系松动拆成可观察的步骤。理解这些步骤，需要先分清三种形态各自在做什么：<strong>对话短剧</strong>提供经过提炼的情境，<strong>对话实录与访谈</strong>保留未经修饰的原话，<strong>规则档案</strong>则把口头约定变成可回看的文本。三者混着看，比只看其中一种更容易看清模式。
+          </p>
+
+          <h3>对话短剧：把「退半步」拍成可数的动作</h3>
+          <p>
+            《晚餐桌上的沉默》是这个方向里完成度最高的系列。它刻意限制场景——一顿饭、一张桌子、三个人——然后用八集讲同一件事。第一集里母亲问了七个问题，孩子答了四个「还行」；到第八集，母亲只问了一个问题，孩子主动说了三句。变化不在台词量，而在<strong>谁先开口、谁停下来听</strong>。
+          </p>
+          <ul>
+            <li>镜头语言上，前四集多用俯拍，人被压在画面下缘；后四集机位逐渐升高到平视。</li>
+            <li>声音设计上，前段碗筷声盖过说话声；后段环境音降低，对话变得清楚。</li>
+            <li>每集片尾附一分钟花絮，演员复述自己这一集「退的是哪一步」。</li>
+          </ul>
+
+          <h3>对话实录与访谈：保留原话里的犹豫和改口</h3>
+          <p>
+            与短剧不同，实录和访谈不追求节奏，它保留停顿、改口和突然的沉默。《第三方视角：父亲怎么说》里，六位父亲有四位在谈到「为什么不介入」时出现长时间停顿，其中两位随后推翻了自己前面的说法。这类内容的价值不在于提供答案，而在于让观众看到<strong>旁观者也会犹豫</strong>，从而理解家庭关系里的三方其实都在试探。
+          </p>
+          <p>
+            比较《手足眼中的那场拉锯》和《第三方视角》会发现一个差异：手足更倾向于描述具体事件，父亲更倾向于描述自己的感受。这意味着同一场冲突，不同位置的家人记住的是完全不同的部分。把两边的说法放在一起看，往往比只听一方更接近全貌。
+          </p>
+
+          <h3>规则档案：约定文本能落地靠的是什么</h3>
+          <p>
+            《边界谈判档案》收录的 36 份文本里，执行率最高的条款有三个共同点：<strong>可量化、有退出机制、双方各让一步</strong>。例如「工作日手机放客厅充电，周末可带到卧室」比「少玩手机」更容易执行；「任何一方可要求暂停讨论 24 小时」比「不许吵」更接近现实。
+          </p>
+          <ul>
+            <li>可量化：把模糊要求换成具体时间、次数或金额，减少事后解释空间。</li>
+            <li>有退出机制：允许某一方暂时不执行，但需说明理由，避免条款变成硬碰硬。</li>
+            <li>双方各让一步：单向约束的条款执行率明显低于双向约束。</li>
+          </ul>
+          <p>
+            值得对照的是《规则迭代：一份家规的七次修订》。它展示了一份约定书如何从十二条删到七条，再补回一条退出机制。删掉的条款大多是当初情绪最激烈时写下的，这也提示观众：<strong>在争执当天定下的规则，往往需要第二次修订</strong>。
+          </p>
+
+          <h3>三种形态怎么搭配着看</h3>
+          <p>
+            如果只是想理解一种处境，建议先看对应的对话短剧，建立画面感；再找同主题的实录或访谈，听真实的人怎么讲；最后翻对应的规则档案，看有没有可参考的条款文本。反过来，如果先看档案再看短剧，容易把戏剧处理当成真实，判断会被带偏。这也是这个品牌把三种形态分开标注类型的原因。
+          </p>
+        </div>
+      </section>
+
+      <!-- 6. 体验指南 -->
+      <section class="section" id="guide">
+        <div class="sec-head">
+          <div class="sec-eyebrow">体验指南 / 消费路径</div>
+          <h2 class="sec-title">第一次看，从哪一部开始比较合适</h2>
+          <p class="sec-lead">按投入时间由短到长排列，也给出判断一部内容值不值得看下去的具体依据。</p>
+        </div>
+        <div class="guide-steps">
+          <div class="guide-step">
+            <div class="num">1</div>
+            <div>
+              <h4>先用一集短剧建立画面感（约 12 分钟）</h4>
+              <p>推荐从《晚餐桌上的沉默》第 1 集开始。它把最常见的冷场拍得具体，看完能判断自己是否对这类表达方式有共鸣，再决定要不要继续。</p>
+            </div>
+          </div>
+          <div class="guide-step">
+            <div class="num">2</div>
+            <div>
+              <h4>再挑一部访谈，听未经修饰的原话（约 25 分钟）</h4>
+              <p>如果对母子关系中的第三方好奇，选《第三方视角：父亲怎么说》；如果是手足位置，选《手足眼中的那场拉锯》。访谈比短剧慢，但信息密度更高。</p>
+            </div>
+          </div>
+          <div class="guide-step">
+            <div class="num">3</div>
+            <div>
+              <h4>判断一部内容值不值得看下去的三个依据</h4>
+              <p>一看它有没有具体场景，而不只是观点；二看它是否允许角色犹豫和改口；三看它给出的约定是否可执行、有退出空间。三条里满足两条，通常值得投入时间。</p>
+            </div>
+          </div>
+          <div class="guide-step">
+            <div class="num">4</div>
+            <div>
+              <h4>最后翻规则档案，找可参考的条款（碎片时间）</h4>
+              <p>《边界谈判档案》适合按关键词挑着看，比如只看「手机」「晚归」「零花钱」。不必从头读到尾，找到与自己处境相近的条款，再看后面的执行反馈。</p>
+            </div>
+          </div>
+          <div class="guide-step">
+            <div class="num">5</div>
+            <div>
+              <h4>类似条目怎么比较</h4>
+              <p>同样讲餐桌，《晚餐桌上的沉默》重过程，《旧事重提的分寸》重时机。比较时先看它聚焦的是「变化」还是「判断」，再决定是否符合当下的需要。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="section" id="faq">
+        <div class="sec-head">
+          <div class="sec-eyebrow">常见问题</div>
+          <h2 class="sec-title">观众最常问的 6 个问题</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>对话短剧一般多久更新一次？<span class="chev" aria-hidden="true"></span></summary>
+            <div class="faq-body">主线系列《晚餐桌上的沉默》每周三更新一集，遇访谈或档案特辑会顺延到周四。支线短剧如《旧事重提的分寸》不固定，通常在两集之间隔一周。公告条会写清当周具体上线内容，以那里为准。</div>
+          </details>
+          <details class="faq-item">
+            <summary>《晚餐桌上的沉默》和《旧事重提的分寸》有什么区别？<span class="chev" aria-hidden="true"></span></summary>
+            <div class="faq-body">前者用连续八集讲一顿饭里的关系变化，重点在「过程」；后者用三集演示提旧事的不同时机，重点在「判断」。如果关心关系怎么慢慢松动，看前者；如果关心某句话该不该说、什么时候说，看后者。</div>
+          </details>
+          <details class="faq-item">
+            <summary>第一次接触这个品牌，从哪个条目开始看比较好？<span class="chev" aria-hidden="true"></span></summary>
+            <div class="faq-body">从《晚餐桌上的沉默》第 1 集开始最稳。它时长最短、情境最日常，能快速判断自己是否接受这种表达方式。看完再决定往下看访谈还是翻档案。</div>
+          </details>
+          <details class="faq-item">
+            <summary>规则档案里的约定真的能执行吗？<span class="chev" aria-hidden="true"></span></summary>
+            <div class="faq-body">档案收录的是真实家庭写下的文本和后续三个月的反馈，执行率参差不齐。可量化、有退出机制、双方各让一步的条款执行率明显更高；单向约束、措辞模糊的条款大多在一两周内失效。每份档案后面都标注了执行情况。</div>
+          </details>
+          <details class="faq-item">
+            <summary>沉默观察系列为什么没有旁白？<span class="chev" aria-hidden="true"></span></summary>
+            <div class="faq-body">因为这一系列想呈现的是语言之外的部分——表情、动作、谁先移开视线。加旁白会把这些细节解释掉，观众就少了自行判断的空间。建议对照厨房机位版本一起看，同一个时段换个视角，感受完全不同。</div>
+          </details>
+          <details class="faq-item">
+            <summary>这个主题的评判标准通常是什么？<span class="chev" aria-hidden="true"></span></summary>
+            <div class="faq-body">我们主要看三点：情境是否具体、是否允许角色犹豫和改口、给出的约定是否可执行。不按「谁对谁错」打分，也不鼓励把戏剧处理当成现实标准。观众评分只作为参考，每条内容下方都保留了可自行判断的细节。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="section" id="comments">
+        <div class="sec-head">
+          <div class="sec-eyebrow">观众评论</div>
+          <h2 class="sec-title">来自 14 位观众的笔记</h2>
+        </div>
+        <div class="comment-grid">
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#a84f3a">林</span>
+              <span class="comment-name">林间小满</span>
+              <span class="comment-stars" aria-label="4 星">★★★★☆</span>
+            </div>
+            <p class="comment-text">《晚餐桌上的沉默》第 8 集那个不问成绩的转折太真实了。我妈也是这样，突然有一天不追着问了，反而吓我一跳。</p>
+            <span class="comment-ref">评论《晚餐桌上的沉默》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#3f6b5e">周</span>
+              <span class="comment-name">周末不加班</span>
+              <span class="comment-stars" aria-label="5 星">★★★★★</span>
+            </div>
+            <p class="comment-text">边界谈判档案里「暂停讨论 24 小时」那一条我抄下来了，上周真用了一次，居然没吵起来。强烈建议多收这类条款。</p>
+            <span class="comment-ref">评论《边界谈判档案》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#b98a3c">陈</span>
+              <span class="comment-name">陈小舟</span>
+              <span class="comment-stars" aria-label="3 星">★★★☆☆</span>
+            </div>
+            <p class="comment-text">沉默观察系列有点闷，十五分钟长镜头我看了两次才看完。但第二次注意到了很多第一次没看到的细节，算是慢热型。</p>
+            <span class="comment-ref">评论《沉默观察》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#5e574f">阿</span>
+              <span class="comment-name">阿禾不吃葱</span>
+              <span class="comment-stars" aria-label="5 星">★★★★★</span>
+            </div>
+            <p class="comment-text">父亲访谈那集最戳我。我爸看完沉默了很久，后来说了一句「我怕说错」。这是我们家第一次聊到这一层。</p>
+            <span class="comment-ref">评论《第三方视角：父亲怎么说》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#8f3f2c">小</span>
+              <span class="comment-name">小鱼在岸上</span>
+              <span class="comment-stars" aria-label="4 星">★★★★☆</span>
+            </div>
+            <p class="comment-text">规则迭代那个第七版删条款的部分很清醒。当初吵架时定的规矩，事后看确实很多不现实，能承认这一点挺难得。</p>
+            <span class="comment-ref">评论《规则迭代》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#3f6b5e">青</span>
+              <span class="comment-name">青柠汽水</span>
+              <span class="comment-stars" aria-label="4 星">★★★★☆</span>
+            </div>
+            <p class="comment-text">旧事重提的分寸三集，我站第三集。饭前说和饭后说真的差太多，我自己试过，饭后提成功率明显高。</p>
+            <span class="comment-ref">评论《旧事重提的分寸》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#b98a3c">半</span>
+              <span class="comment-name">半页笔记</span>
+              <span class="comment-stars" aria-label="5 星">★★★★★</span>
+            </div>
+            <p class="comment-text">手足视角那集让我意识到，我和我姐一直在传话，其实谁都没真正面对问题。看完把两边拉到一个群里说了。</p>
+            <span class="comment-ref">评论《手足眼中的那场拉锯》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#a84f3a">唐</span>
+              <span class="comment-name">唐糖不甜</span>
+              <span class="comment-stars" aria-label="3 星">★★★☆☆</span>
+            </div>
+            <p class="comment-text">内容不错，就是有些集数太短了，刚进入状态就结束。希望周末安排那部能多拍几集，对比很有意思。</p>
+            <span class="comment-ref">评论《周末安排谁说了算》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#5e574f">木</span>
+              <span class="comment-name">木木夕</span>
+              <span class="comment-stars" aria-label="4 星">★★★★☆</span>
+            </div>
+            <p class="comment-text">档案里手机那条我照做了，工作日放客厅充电。坚持了两周，失败一次，但整体比之前好。关键是真的写下来了。</p>
+            <span class="comment-ref">评论《边界谈判档案》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#8f3f2c">林</span>
+              <span class="comment-name">林深见鹿</span>
+              <span class="comment-stars" aria-label="5 星">★★★★★</span>
+            </div>
+            <p class="comment-text">第一次看到把「沉默」当成主角来拍的，厨房机位那版比客厅版更压抑，但也更真实。建议两版对照着看。</p>
+            <span class="comment-ref">评论《沉默观察》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#3f6b5e">南</span>
+              <span class="comment-name">南瓜马车</span>
+              <span class="comment-stars" aria-label="4 星">★★★★☆</span>
+            </div>
+            <p class="comment-text">规则档案的执行反馈写得很诚实，有的直接写「未执行」。这种不粉饰的态度让我更愿意相信其他内容。</p>
+            <span class="comment-ref">评论《边界谈判档案》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#b98a3c">一</span>
+              <span class="comment-name">一只橘猫</span>
+              <span class="comment-stars" aria-label="3 星">★★★☆☆</span>
+            </div>
+            <p class="comment-text">父亲访谈里有一位说得太绕了，听半天没听明白立场。其他几位还好，整体四星吧，扣一星给这位。</p>
+            <span class="comment-ref">评论《第三方视角：父亲怎么说》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#a84f3a">云</span>
+              <span class="comment-name">云中散步</span>
+              <span class="comment-stars" aria-label="5 星">★★★★★</span>
+            </div>
+            <p class="comment-text">看完第七版家规，我把自己家那条「不许顶嘴」划掉了。改成「可以反对，但要给理由」，感觉空气都松了。</p>
+            <span class="comment-ref">评论《规则迭代》</span>
+          </div>
+          <div class="comment-card">
+            <div class="comment-head">
+              <span class="avatar" style="background:#5e574f">慢</span>
+              <span class="comment-name">慢半拍</span>
+              <span class="comment-stars" aria-label="4 星">★★★★☆</span>
+            </div>
+            <p class="comment-text">周末安排那两集对比着看很有效。我妈看完第二集，第一次问我「你想怎么安排」，虽然最后还是按她的来，但至少问了。</p>
+            <span class="comment-ref">评论《周末安排谁说了算》</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="section" id="news">
+        <div class="sec-head">
+          <div class="sec-eyebrow">相关资讯</div>
+          <h2 class="sec-title">近期值得留意的 6 条动态</h2>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/mama-news01/600/400" alt="晚餐桌上的沉默第八集剧照" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-date">2026-11-25</div>
+              <h3 class="news-title">《晚餐桌上的沉默》第 8 集上线，全季转折点出现</h3>
+              <p class="news-summary">母亲第一次没有追问成绩，转而问「今天有什么想说的」。这一集之后，系列将进入第二季筹备。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/mama-news02/600/400" alt="边界谈判档案新增条款页面" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-date">2026-11-24</div>
+              <h3 class="news-title">边界谈判档案新增三份约定文本，含手机睡前存放条款</h3>
+              <p class="news-summary">三份新档案分别涉及晚归时间、睡前手机存放和周末零花钱，均附三个月执行反馈。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/mama-news03/600/400" alt="规则迭代第七版家规文本" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-date">2026-11-23</div>
+              <h3 class="news-title">一份家规的第七次修订完成，删去两条从未执行的条款</h3>
+              <p class="news-summary">最终版约定书新增「冷静期」退出机制，并首次由母子双方共同署名。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/mama-news04/600/400" alt="直播预告：怎么和妈妈谈手机使用" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-date">2026-11-22</div>
+              <h3 class="news-title">11 月 25 日晚直播：怎么和妈妈谈一次手机使用</h3>
+              <p class="news-summary">两位家庭沟通顾问将现场拆解观众提问，直播回放次日在最新更新区上线。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/mama-news05/600/400" alt="沉默观察厨房机位截图" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-date">2026-11-20</div>
+              <h3 class="news-title">沉默观察推出厨房机位加更版，双视角对照观看</h3>
+              <p class="news-summary">同一时段换一个视角，观众可对照两版观察谁先移开视线，评论区已出现大量对照笔记。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-thumb">
+              <img src="https://picsum.photos/seed/mama-news06/600/400" alt="观众投稿家庭沟通笔记" width="600" height="400" loading="lazy">
+            </div>
+            <div class="news-body">
+              <div class="news-date">2026-11-18</div>
+              <h3 class="news-title">观众投稿频道累计收到 41 则家庭沟通笔记，新增「传话人」专题</h3>
+              <p class="news-summary">投稿中手足传话的经历反复出现，品牌据此整理出「传话人」专题，预计下月上线。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="section" id="related">
+        <div class="sec-head">
+          <div class="sec-eyebrow">相关推荐</div>
+          <h2 class="sec-title">延伸方向与可继续搜索的条目</h2>
+        </div>
+        <div class="rec-tags">
+          <a class="rec-tag" href="/#featured">餐桌对话实录 <span class="rt-count">32</span></a>
+          <a class="rec-tag" href="/#featured">手机使用约定 <span class="rt-count">9</span></a>
+          <a class="rec-tag" href="/#featured">晚归时间协商 <span class="rt-count">7</span></a>
+          <a class="rec-tag" href="/#featured">零花钱额度条款 <span class="rt-count">6</span></a>
+          <a class="rec-tag" href="/#featured">翻旧账时机 <span class="rt-count">11</span></a>
+          <a class="rec-tag" href="/#featured">家庭三角关系 <span class="rt-count">14</span></a>
+          <a class="rec-tag" href="/#featured">退出机制设计 <span class="rt-count">8</span></a>
+          <a class="rec-tag" href="/#featured">观众投稿笔记 <span class="rt-count">41</span></a>
+        </div>
+      </section>
+
+      <!-- 11. 补充板块：热门榜单 -->
+      <section class="section" id="rank">
+        <div class="sec-head">
+          <div class="sec-eyebrow">热门榜单</div>
+          <h2 class="sec-title">11 月第 4 周观众观看排行</h2>
+        </div>
+        <div class="rank-list">
+          <div class="rank-item">
+            <span class="rank-no">1</span>
+            <div class="rank-main">
+              <div class="rank-name">晚餐桌上的沉默</div>
+              <div class="rank-sub">第 8 集 · 今日更新 · 12.8 万次观看</div>
+            </div>
+            <span class="rank-score">9.4</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">2</span>
+            <div class="rank-main">
+              <div class="rank-name">规则迭代：一份家规的七次修订</div>
+              <div class="rank-sub">第七版 · 11 月 23 日更新 · 7.4 万次查阅</div>
+            </div>
+            <span class="rank-score">9.2</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">3</span>
+            <div class="rank-main">
+              <div class="rank-name">边界谈判档案</div>
+              <div class="rank-sub">新增 3 份 · 11 月 24 日更新 · 8.6 万次查阅</div>
+            </div>
+            <span class="rank-score">9.1</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">4</span>
+            <div class="rank-main">
+              <div class="rank-name">第三方视角：父亲怎么说</div>
+              <div class="rank-sub">第 6 位 · 11 月 22 日上线 · 6.7 万次观看</div>
+            </div>
+            <span class="rank-score">9.0</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">5</span>
+            <div class="rank-main">
+              <div class="rank-name">沉默观察：没说出口的十五分钟</div>
+              <div class="rank-sub">厨房机位加更 · 11 月 23 日上线 · 5.2 万次观看</div>
+            </div>
+            <span class="rank-score">8.9</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">6</span>
+            <div class="rank-main">
+              <div class="rank-name">手足眼中的那场拉锯</div>
+              <div class="rank-sub">第 4 位 · 11 月 15 日上线 · 3.8 万次观看</div>
+            </div>
+            <span class="rank-score">8.8</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">7</span>
+            <div class="rank-main">
+              <div class="rank-name">旧事重提的分寸</div>
+              <div class="rank-sub">第 3 集 · 11 月 20 日上线 · 4.9 万次观看</div>
+            </div>
+            <span class="rank-score">8.7</span>
+          </div>
+          <div class="rank-item">
+            <span class="rank-no">8</span>
+            <div class="rank-main">
+              <div class="rank-name">周末安排谁说了算</div>
+              <div class="rank-sub">第 2 集 · 11 月 12 日上线 · 5.5 万次观看</div>
+            </div>
+            <span class="rank-score">8.6</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 侧栏 -->
+    <aside class="side-col">
+      <div class="side-card">
+        <div class="side-title">频道索引</div>
+        <nav class="side-links" aria-label="侧栏频道索引">
+          <a href="/#overview">领域概览 <span class="sl-count">1</span></a>
+          <a href="/#featured">精选推荐 <span class="sl-count">8</span></a>
+          <a href="/#latest">最新更新 <span class="sl-count">10</span></a>
+          <a href="/#categories">分类频道 <span class="sl-count">8</span></a>
+          <a href="/#deepdive">深度解析 <span class="sl-count">1</span></a>
+          <a href="/#guide">体验指南 <span class="sl-count">5</span></a>
+          <a href="/#faq">常见问题 <span class="sl-count">6</span></a>
+          <a href="/#comments">观众评论 <span class="sl-count">14</span></a>
+          <a href="/#news">相关资讯 <span class="sl-count">6</span></a>
+          <a href="/#rank">热门榜单 <span class="sl-count">8</span></a>
+        </nav>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title">本周热看</div>
+        <div class="side-hot">
+          <div class="side-hot-item">
+            <span class="side-hot-no">1</span>
+            <div>
+              <div class="side-hot-name">晚餐桌上的沉默 第 8 集</div>
+              <div class="side-hot-meta">今天 09:30 · 9.4 分</div>
+            </div>
+          </div>
+          <div class="side-hot-item">
+            <span class="side-hot-no">2</span>
+            <div>
+              <div class="side-hot-name">规则迭代 第七版</div>
+              <div class="side-hot-meta">11 月 23 日 · 9.2 分</div>
+            </div>
+          </div>
+          <div class="side-hot-item">
+            <span class="side-hot-no">3</span>
+            <div>
+              <div class="side-hot-name">边界谈判档案 新增 3 份</div>
+              <div class="side-hot-meta">11 月 24 日 · 9.1 分</div>
+            </div>
+          </div>
+          <div class="side-hot-item">
+            <span class="side-hot-no">4</span>
+            <div>
+              <div class="side-hot-name">父亲访谈 第 6 位</div>
+              <div class="side-hot-meta">11 月 22 日 · 9.0 分</div>
+            </div>
+          </div>
+          <div class="side-hot-item">
+            <span class="side-hot-no">5</span>
+            <div>
+              <div class="side-hot-name">沉默观察 厨房机位</div>
+              <div class="side-hot-meta">11 月 23 日 · 8.9 分</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title">观看提示</div>
+        <p class="side-note">
+          <b>今晚 20:00</b> 有直播，主题是「怎么和妈妈谈一次手机使用」。直播回放会在次日上午更新到<a href="/#latest" style="color:var(--brand);border-bottom:1px dotted var(--brand)">最新更新</a>区，错过直播的可以第二天看回放。
+        </p>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title">投稿入口</div>
+        <p class="side-note">
+          如果你家也有一份写下来的约定，或一段没被说出口的十五分钟，可以投到观众投稿频道。目前已经收录 <b>41 则</b>笔记，「传话人」专题正在整理中。
+        </p>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- ===== 页尾 ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3C8 3 5 6.2 5 10.2c0 2.6 1.4 4.9 3.6 6.2L8 21h8l-.6-4.6c2.2-1.3 3.6-3.6 3.6-6.2C19 6.2 16 3 12 3Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M9.5 9.5c0 1.4 1.1 2.5 2.5 2.5s2.5-1.1 2.5-2.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-text" style="color:#f2ede6">渐渐击破妈妈的防线</span>
+          </div>
+          <p class="footer-desc">一个记录家庭沟通如何一点点松动的视频品牌。用对话短剧、真实访谈和规则档案，讲清楚关系变化里那些可以观察的细节。</p>
+        </div>
+        <div class="footer-col">
+          <h5>内容类型</h5>
+          <a href="/#featured">对话短剧</a>
+          <a href="/#featured">访谈实录</a>
+          <a href="/#featured">规则档案</a>
+          <a href="/#featured">沉默观察</a>
+        </div>
+        <div class="footer-col">
+          <h5>频道入口</h5>
+          <a href="/#categories">餐桌对话</a>
+          <a href="/#categories">边界谈判</a>
+          <a href="/#categories">旧事重提</a>
+          <a href="/#categories">第三方视角</a>
+        </div>
+        <div class="footer-col">
+          <h5>关于与参与</h5>
+          <a href="/#overview">领域概览</a>
+          <a href="/#guide">体验指南</a>
+          <a href="/#comments">观众评论</a>
+          <a href="/#news">相关资讯</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="fb-note">数据说明：观看次数、评分与热度为站点内部示例统计，用于展示内容排列，不构成第三方评价。所有日期以 2026 年 11 月 25 日为基准。</span>
+        <span>© 2026 渐渐击破妈妈的防线 · 内容示例站点</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script>
+    (function () {
+      var toTop = document.getElementById('toTop');
+      var ticking = false;
+      function onScroll() {
+        if (!ticking) {
+          window.requestAnimationFrame(function () {
+            if (window.scrollY > 640) {
+              toTop.classList.add('show');
+            } else {
+              toTop.classList.remove('show');
+            }
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      toTop.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // 保证锚点滚动不被吸顶条遮挡（CSS scroll-margin 已设置，此处兜底处理非 section 目标）
+      document.querySelectorAll('a[href^="/#"]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          var id = link.getAttribute('href').slice(2);
+          var target = document.getElementById(id);
+          if (target) {
+            e.preventDefault();
+            var offset = 118;
+            var top = target.getBoundingClientRect().top + window.scrollY - offset;
+            window.scrollTo({ top: top, behavior: 'smooth' });
+          }
+        });
+      });
+    })();
+  </script>
+
+</body>
+  </html>
